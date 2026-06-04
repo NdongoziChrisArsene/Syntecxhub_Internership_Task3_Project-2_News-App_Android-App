@@ -1,0 +1,2 @@
+-keep class com.chrisarsene.newsapp.** { *; }
+-keep class com.google.gson.** { *; }
